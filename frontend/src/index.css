@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-dark-950: #030509;
+  --color-dark-900: #070A13;
+  --color-dark-800: #0D1222;
+  --color-dark-700: #171E32;
+  --color-dark-600: #232D48;
+  --color-dark-500: #384463;
+  --color-dark-400: #64748B;
+  --color-dark-300: #94A3B8;
+  --color-dark-200: #E2E8F0;
+  --color-dark-100: #F1F5F9;
+
+  --color-brand-purple: #6366F1;
+  --color-brand-teal: #14B8A6;
+  --color-brand-orange: #F97316;
+  --color-brand-pink: #EC4899;
+
+  --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@utility glass-panel {
+  background: rgba(13, 18, 34, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@utility glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  &:hover {
+    background: rgba(13, 18, 34, 0.85);
+    border-color: rgba(99, 102, 241, 0.3);
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.1);
+    transform: translateY(-4px);
+  }
+}
+
+@utility text-glow-purple {
+  text-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+}
+
+@utility text-glow-teal {
+  text-shadow: 0 0 20px rgba(20, 184, 166, 0.5);
+}
+
+@utility glow-btn-purple {
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+  transition: all 0.3s ease;
+  &:hover {
+    box-shadow: 0 4px 30px rgba(99, 102, 241, 0.7);
+  }
+}
+
+@utility glow-btn-teal {
+  box-shadow: 0 4px 20px rgba(20, 184, 166, 0.4);
+  transition: all 0.3s ease;
+  &:hover {
+    box-shadow: 0 4px 30px rgba(20, 184, 166, 0.7);
+  }
+}
+
+@utility animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
+
+body {
+  background-color: var(--color-dark-950);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030509;
+}
+::-webkit-scrollbar-thumb {
+  background: #171E32;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #232D48;
+}
